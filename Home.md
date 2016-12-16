@@ -9,4 +9,6 @@ Let us introduce you the Music Library used for managing songs. Each song has a 
 ![Class Diagram](http://i.imgur.com/XqUiIYG.png)
 
 # Testing info
-Website admin login: honza password: heslo123
+Website admin access
+login: honza
+password: heslo123
