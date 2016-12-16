@@ -12,3 +12,12 @@ Let us introduce you the Music Library used for managing songs. Each song has a 
 Website admin access
 login: honza
 password: heslo123
+
+#REST testing info
+URL for REST for all genres: /pa165/rest/genres/
+This is an example output for this service with two genres already put into database: 
+[{"id":1,"name":"Metal","description":"metal music"},{"id":2,"name":"Rock","description":"rock music"}]
+
+URL for REST for one genre: /pa165/rest/genres/{id}
+his is an example output for this service with id 1: 
+{"id":1,"name":"Metal","description":"metal music"}
