@@ -13,6 +13,10 @@ Website admin access
 login: honza
 password: heslo123
 
+Website non-admin access
+login: pepa
+password: heslo1234
+
 #REST testing info
 URL for REST for all genres: /pa165/rest/genres/
 This is an example output for this service with two genres already put into database: 
