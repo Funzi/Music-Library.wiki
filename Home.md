@@ -15,7 +15,7 @@ password: heslo123
 
 Website non-admin access
 login: pepa
-password: heslo1234
+password: heslo1234.
 
 #REST testing info
 URL for REST for all genres: /pa165/rest/genres/
