@@ -4,6 +4,7 @@ Let us introduce you the Music Library used for managing songs. Each song has a 
 
 # Use case diagram
 ![](http://www.fi.muni.cz/~xstoura1/usecase.png)
+![](http://imgur.com/a/SBp9o)
 
 # Class diagram
 ![Class Diagram](http://i.imgur.com/XqUiIYG.png)
